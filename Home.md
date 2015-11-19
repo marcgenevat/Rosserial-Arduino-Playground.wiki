@@ -28,7 +28,7 @@ $ rosrun rosserial_python serial_node.py /dev/ttyUSB0
 Terminal 3:
 $ pub lcd std_msgs/String <string>
 
-
+![](https://github.com/marcgenevat/Rosserial-Arduino-Playground/blob/master/perception_exercise/images/sub_lcd.jpg?raw=true)
 
 Enjoy!
 
